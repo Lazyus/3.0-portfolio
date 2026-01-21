@@ -1,0 +1,196 @@
+    body{
+		background: linear-gradient( rgb(0, 0, 0),rgb(24, 97, 90));
+	}
+	
+	#twod-galleri{
+        display: flex;
+		flex-direction: column;
+		align-items: center;
+        height: auto;
+        width: 70%;
+        margin: auto;
+        margin-top: 2rem;
+        background-color: rgb(53, 175, 169);
+        position: relative;
+        justify-content: center;
+        text-align: center;
+        border-radius: 1rem;
+        color: rgb(39, 39, 39);
+    }
+
+	#threed-gallery{
+		        display: flex;
+		flex-direction: column;
+		align-items: center;
+        height: auto;
+        width: 70%;
+        margin: auto;
+        margin-top: 2rem;
+        background-color: rgb(45, 147, 142);
+        position: relative;
+        justify-content: center;
+        text-align: center;
+        border-radius: 1rem;
+        color: rgb(39, 39, 39);
+		
+	}
+
+	#music-gallery{
+		        display: flex;
+		flex-direction: column;
+		align-items: center;
+        height: auto;
+        width: 70%;
+        margin: auto;
+        margin-top: 2rem;
+        background-color: rgb(36, 119, 115);
+        position: relative;
+        justify-content: center;
+        text-align: center;
+        border-radius: 1rem;
+        color: rgb(39, 39, 39);
+	}
+
+	#threed-gallery img{
+		width: 70%;
+		margin-bottom: 5rem;
+	}
+
+	#threed-gallery h2{
+		margin-top: 5rem;
+		margin-bottom: 2rem;
+		font-size: 2rem;
+	}
+
+
+	ul {
+    padding-left: 0;
+    list-style: none;
+}
+
+	div h2{
+		font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+	}
+
+    #page-gallery header {
+	display: flex;
+	justify-content: center;
+}
+
+#page-gallery .gallery {
+	position: relative;
+	width: 60%;
+	margin: 0 auto;
+    margin-top: 2rem;
+    
+}
+
+#page-gallery .gallery .next,
+#page-gallery .gallery .prev {
+	position: absolute;
+	background-color: aliceblue;
+	top: 50%;
+	z-index: 1;
+	transform: translateY(-50%);
+	padding: 20px 12px;
+	font-size: 20px;
+	user-select: none;
+    cursor: pointer;
+	transition: ease-in-out .5s;
+}
+
+
+#page-gallery .gallery .prev:hover{
+	padding: 25px 17px;
+}
+
+#page-gallery .gallery .next:hover{
+	padding: 25px 18px;
+}
+
+#page-gallery .gallery .next {
+	right: 0;
+}
+
+#page-gallery .gallery .prev {
+	left: 0;
+}
+
+#page-gallery .gallery .galler__keyhole {
+	overflow: hidden;
+}
+
+#page-gallery .gallery .gallery__ul {
+	display: flex;
+	padding-left: 0;
+}
+
+
+#page-gallery .gallery .gallery__ul li {
+	flex: 1 0 100%;
+}
+
+#page-gallery .gallery .gallery__ul li img {
+	width: 100%;
+	height: 35rem;
+	display: block;
+	object-fit: cover;
+}
+
+/* DOTS */
+.dots-wrapper {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin-bottom: 4rem;
+}
+
+.dots-wrapper li svg {
+	width: 20px;
+}
+
+.dots-wrapper li svg.active circle {
+	fill: aquamarine;
+}
+
+li.active svg circle {
+    fill: cyan;
+}
+
+.option-card{
+	background: linear-gradient( rgb(39, 39, 39),rgb(53, 175, 169));
+	height: 3rem;
+	display: flex;
+	flex-direction: row;
+	gap: 0.75rem;
+	align-items: center;
+	justify-content: center;
+}
+
+.option-card button{
+	width: 4.25rem;
+	height: 2rem;
+	transition: ease-in-out .175s;
+	border-style: none;
+	font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.option-card button:hover{
+	width: 4.5rem;
+	height: 2.25rem;
+	font-size: 0.95rem;
+}
+
+.galler__keyhole figcaption{
+	font-size: 3rem;
+	margin-bottom: 1rem;
+}
+
+.content-toggle{
+	    height: 0;
+    overflow: hidden;
+    background-color: #dcebfa;
+    padding: 0 5px;
+    transition: height .4s;
+	
+}

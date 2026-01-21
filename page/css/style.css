@@ -1,0 +1,186 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: rgb(194, 194, 194);
+}
+
+header{
+    background-color: rgb(39, 39, 39);
+    margin-left: auto;
+    margin-right: auto;
+    padding: 2.5rem;
+    position: relative;
+}
+
+.section-img-header{
+    display: flex;
+    background: linear-gradient(rgb(123, 255, 255), rgb(39, 39, 39));
+    height: 20rem;
+}
+
+div.section-img-header a{
+    margin: auto;
+}
+
+
+footer{
+    margin: auto;
+    background-color: whitesmoke;
+}
+
+.nav-list{
+    display: flex;
+    margin-top: auto;
+    gap: 1rem;
+}
+
+li{
+    list-style: none;
+    color: rgb(39, 39, 39);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+button.nav-toggle-button{
+    height: 3rem;
+    width: 2rem;
+    position: absolute;
+    translate:  -50% -50%;
+    background-color: black;
+    transition: ease-in-out 1.2s;
+    cursor: pointer;
+    z-index: 2;
+}
+
+button.nav-toggle-button:hover{
+    width: 2.5rem;
+    transform: rotate(720deg);
+    background-color: rgb(12, 180, 180);
+}
+
+.nav-list{
+        position: absolute;
+        top: 1.3rem;
+        left: 4rem;
+        transform: translateX(-125%);
+        flex-direction: row;
+        transform-origin: top;
+        overflow: hidden;
+        transition: all 0.9s ease-in-out
+}
+
+.nav-list a{
+        display: block;
+    padding: 0.5rem 0.6rem;
+    text-decoration: none;
+    color: var(--text);
+    border-radius: 6px;
+    transition: ease-in-out 0.5s;
+    z-index: 0;
+}
+
+ header nav .nav-list a:hover{
+    color: rgb(233, 233, 233);
+    font-size: 1.07rem;
+}
+
+    nav[aria-expanded="true"] .nav-list {
+        transform: translateX(0);
+    }
+
+    nav[aria-expanded="true"] .nav-list a{
+        color: rgb(12, 180, 180);
+    }
+
+    .body-container-boxes{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        width: 70%;
+        margin: auto;
+        margin-top: 3rem;
+        gap: 2rem;
+    }
+
+    @media (width < 1000px){
+        .body-container-boxes{
+            grid-template-columns: 1fr;
+        }
+    }
+
+
+    .text-info-card{
+        display: flex;
+        height: auto;
+        width: auto;
+        background-color: rgb(53, 175, 169);
+        position: relative;
+        justify-content: center;
+        text-align: center;
+        border-radius: 1rem;
+        color: rgb(39, 39, 39);
+    }
+
+    .mini-card-pill{
+        width: 75%;
+        background-color: rgb(39, 39, 39);
+        height: 1.1rem;
+        position: absolute;
+        top: 0;
+    }
+
+       .mini-card-pill2{
+        width: 75%;
+        background-color: rgb(39, 39, 39);
+        height: 1.1rem;
+        position: absolute;
+        bottom: 0;
+    }
+
+
+   div > section h2{
+        margin-top: 2rem;
+        display: flex;
+        
+    }
+    
+    .wrapper{
+        padding: 3rem;
+    }
+
+    .inbetween-line{
+        margin-top: 2.5rem;
+        margin-bottom: 2.5rem;
+        height: 0.15rem;
+        background-color: rgb(39, 39, 39);
+    }
+
+    .container-things-idk{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        width: 65%;
+        margin: auto;
+       gap: 2rem;
+    }
+
+    footer{
+        background-color: rgb(194, 194, 194);
+    }
+
+    .grey-betweenline{
+        height: 1rem;
+        width: 100%;
+        background-color: grey;
+        margin-top: 1.5rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .footer-container{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 2rem;
+        padding: 2rem;
+       
+    }
+
+    .footer-container > section{
+        margin: auto;
+    }

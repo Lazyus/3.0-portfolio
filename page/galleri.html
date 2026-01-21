@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/galleri.css">
+    <script src="js/burber.js" defer></script>
+    <script src="js/galleri.js" defer></script>
+    <script src="js/option.js" defer></script>
+
+</head>
+<body>
+            <div class="section-img-header">
+            <a href="index.html"><img src="noget" alt="noget"></a>
+    </div>
+    <header>
+                        <button class="nav-toggle-button" aria-controls="primary-nav" aria-expanded="false"
+                    aria-label="Åbn navigation">
+                    <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    </svg>
+                </button>
+        <nav id="primary-nav" aria-expanded="false">
+            <ul class="nav-list">
+                <li>
+                    <a href="index.html">Home Page</a>
+                </li>
+                <li>
+                    <a href="galleri">Gallery</a>
+                </li>
+                <li>
+                    <a href="aboutme.html">About me</a>
+                </li>
+                <li>
+                    <a href="wheretofind.html">Where to find me</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="option-card">
+            <button class="twod tog-button" data-target="#twod-galleri">2D Art</button>
+            <button class="threed tog-button" data-target="#threed-gallery">3D Art</button>
+            <button class="music tog-button" data-target="#music-gallery">Music</button>
+            <button class="code tog-button" data-target="#code-galleri">Code</button>
+        </section>
+                    <div id="twod-galleri" class="content-toggle">
+                        <div class="mini-card-pill"></div>
+                        <h2>2D Art Galleries</h2>     
+	    <div id="page-gallery">
+			<div class="gallery">
+				<button class="gallery__left next">&gt;</button>
+				<button class="gallery__right prev">&lt;</button>
+				<div class="galler__keyhole">
+					<ul class="gallery__ul">
+						<li class="first"><figure><figcaption>2025</figcaption><a href="Galleries/twentytwentyfive.html"><img src="galleri/kinda_finished_version.png" alt=""></a></figure></li>
+                        <li class="second"><figure><figcaption>2024</figcaption><a href="Galleries/twentytwentyfour.html"><img src="galleri/Me doing kamehameha.png" alt=""></a></figure></li>
+                        <li class="third"><figure><figcaption>2023-2022</figcaption><a href="Galleries/twentytwentythreetwo.html"><img src="galleri/2023.png" alt=""></a></figure></li>
+					</ul>
+				</div>
+				<ul class="dots-wrapper"></ul>
+			</div>    
+                </div>
+                <div class="mini-card-pill2"></div> 
+                </div>
+                <div id="threed-gallery" class="content-toggle">
+                <div class="mini-card-pill"></div>
+                    <h2>3D gallery, 2025</h2>
+                    <a href="threed__gallery.html"> <img src="galleri/2 mans project.jpeg" alt=""> </a>
+                <div class="mini-card-pill2"></div>
+                </div>
+                <div id="music-gallery" class="content-toggle">
+                    <a href="music-gallery.html"><img src="got nothing here lmao" alt="got nothing here lmao"></a>
+                </div>
+                <div id="code-galleri" class="content-toggle">
+                    asdasd
+                </div>
+    </main>
+    <footer>
+
+    </footer>
+</body>
+</html>
